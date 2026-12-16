@@ -110,7 +110,11 @@ python3 webscrape.py --csv spots.csv
 
 ## Edit those lines to fit your setup<br>
 
-Line 42 & 170 in webscrape.py and line 625 in telemetry.py to set what hf-band you are using in Mhz<br>
+in webscrape.py change two lines to match the band you are using for your balloon<br>
+Line 42 change this to the band you are using in meters, like 10, 12 or 20 <br>
+around line 170 look for  "if re.match('28.*', row[2]):" set this to the band you are using in Mhz<br>
+ 
+ and in telemetry.py around line 640 "if re.match('28.*', row[2]):"  set what hf-band you are using in Mhz<br>
 
 In the html file, insert you google map key in line 16, edit Line 7, then search for "var baseLng =" and <br>
 "var contentString =" and edit to your liking<br>
